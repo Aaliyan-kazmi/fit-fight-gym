@@ -1,0 +1,5 @@
+{
+  "name": "Fit & Fight Gym and Boxing Club",
+  "description": "Official website for Fit N Fight Gym and Boxing Club - Strength, Fight Fitness, and Community.",
+  "requestFramePermissions": ["geolocation"]
+}
